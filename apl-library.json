@@ -1,0 +1,20 @@
+{
+  "name": "semopy",
+  "package": "semopy",
+  "version": "1.0.0",
+  "title": "مكتبة semopy — مكتبة semopy للغة APL للغة APL",
+  "description": "مكتبة semopy للغة APL. كلمات عربية للغة APL تلف حزمة semopy.",
+  "entry": "semopy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "semopy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "semopy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-semopy"
+}
